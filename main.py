@@ -138,7 +138,6 @@ def discord():
 # Create the GUI
 root = tk.Tk()
 root.title("Roblox Account Creator")
-root.iconbitmap(r"img\icon.ico")
 root.geometry("500x450")
 
 ascii_label = tk.Label(root, text=ascii, justify="center", font=("Courier", 8))
