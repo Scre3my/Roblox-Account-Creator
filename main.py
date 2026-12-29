@@ -9,14 +9,9 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from colorama import init, Fore, Back, Style
 
-# Define the ASCII art for Re3TrOs
-ascii = f"""
-██████╗░███████╗██████╗░████████╗██████╗░░█████╗░░██████╗
-██╔══██╗██╔════╝╚════██╗╚══██╔══╝██╔══██╗██╔══██╗██╔════╝
-██████╔╝█████╗░░░█████╔╝░░░██║░░░██████╔╝██║░░██║╚█████╗░
-██╔══██╗██╔══╝░░░╚═══██╗░░░██║░░░██╔══██╗██║░░██║░╚═══██╗
-██║░░██║███████╗██████╔╝░░░██║░░░██║░░██║╚█████╔╝██████╔╝
-╚═╝░░╚═╝╚══════╝╚═════╝░░░░╚═╝░░░╚═╝░░╚═╝░╚════╝░╚═════╝░
+# Define the ASCII art for Scre3my
+ascii = """
+S C R E 3 M Y
 """
 
 window_size = (800, 600)
@@ -130,7 +125,7 @@ def Gender2(driver):
     driver.execute_script("arguments[0].click();", Gender2)
 
 def show_help():
-    help_text = "Channel 1: Enter the required quantity.\nChannel 2: Enter the starting name prefix. For example, Re3TrOs_ #output Re3TrOs_34DFBFR(If you want to generate random values without input)\nChannel 3: Enter the number of characters for the username. For example, 17 #output Re3TrOs_34DFBFR\n\n\nช่องที่ 1 ใส่จำนวนที่ต้องให้สร้าง\nช่องที่ 2 ใส่ชื่อที่ต้องให้ชึ้นต้น ตัวอย่าง Re3TrOs_ #output Re3TrOs_34DFBFR(ถ้าต้องการสุ่มไม่ต้องพิมไร)\nช่องที่ 3 คือจำนวนอักษรว่าจะให้ Username มีกี่ตัวอักษร ตัวอย่าง 17 #output Re3TrOs_34DFBFR"
+    help_text = "Channel 1: Enter the required quantity.\nChannel 2: Enter the starting name prefix. For example, Scre3my_ #output Scre3my_34DFBFR(If you want to generate random values without input)\nChannel 3: Enter the number of characters for the username. For example, 17 #output Scre3my_34DFBFR\n\n\nช่องที่ 1 ใส่จำนวนที่ต้องให้สร้าง\nช่องที่ 2 ใส่ชื่อที่ต้องให้ชึ้นต้น ตัวอย่าง Scre3my_ #output Scre3my_34DFBFR(ถ้าต้องการสุ่มไม่ต้องพิมไร)\nช่องที่ 3 คือจำนวนอักษรว่าจะให้ Username มีกี่ตัวอักษร ตัวอย่าง 17 #output Scre3my_34DFBFR"
     help_window = tk.Toplevel(root)
     help_window.title("Help")
     help_label = tk.Label(help_window, text=help_text, justify="center")
@@ -149,7 +144,7 @@ root.geometry("500x450")
 ascii_label = tk.Label(root, text=ascii, justify="center", font=("Courier", 8))
 ascii_label.pack()
 
-credits_label = tk.Label(root, text="[!] Credits to DISCORD RE3TROS COMMUNITY.", justify="center")
+credits_label = tk.Label(root, text="[!] Credits to Scre3my.", justify="center")
 credits_label.pack()
 
 iterations_label = tk.Label(root, text="Enter the number of iterations:")
