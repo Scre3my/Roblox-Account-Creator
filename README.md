@@ -27,9 +27,8 @@ Suggestions, bug reports, and documentation improvements are welcome through [Gi
 
 ## Credits
 
-- **Scre3my** — Repository maintainer.
-- **DISCORD NSTIOM COMMUNITY** — Original development.
+- **[Scre3my](https://github.com/Scre3my)** — Original developer and repository maintainer.
 
 ## License
 
-Licensing is pending confirmation of the original copyright holder's permission.
+This project is released under the [MIT License](LICENSE).
